@@ -14,10 +14,6 @@ The first one is the method configuration file where you define which step you a
 
 The second one is the [Multicorpus](https://github.com/ToolAutomaticSum/MOTS/wiki/) configuration file where you define the multicorpus you want to summarize. 
 
-	 
-## Built With
-
-* [Maven](https://maven.apache.org/) - Dependency Management
 
 ## Authors
 
