@@ -10,7 +10,7 @@ MOTS (MOdular Tool for Summarization) is a summarization system, written in Java
 
 MOTS use two configuration files.
 
-The first one is the method configuration file where you define which step you add to the [MOTS pipeline](https://github.com/ToolAutomaticSum/MOTS/wiki/).
+The first one is the method configuration file where you define which step you add to the [MOTS pipeline](https://github.com/ToolAutomaticSum/MOTS/wiki/MOTS-Pipeline).
 
 The second one is the [Multicorpus](https://github.com/ToolAutomaticSum/MOTS/wiki/) configuration file where you define the multicorpus you want to summarize. 
 
