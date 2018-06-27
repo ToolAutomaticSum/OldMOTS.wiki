@@ -36,5 +36,6 @@ The atomic processings have their input and output specified via inheritance of 
 
 These interfaces make the Process class able to use java methods to adapt input and output between each atomic processing.
 
+![](https://github.com/ToolAutomaticSum/MOTS/blob/master/docs/wiki/UML_Method.PNG)
 
 All atomic processings are independent and follow compatibility rules, so our system architecture is completely modular. 
