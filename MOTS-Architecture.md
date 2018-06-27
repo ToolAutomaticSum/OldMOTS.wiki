@@ -23,3 +23,18 @@ So MOTS system consists in reading a "multicorpus" and apply a summarization mod
 ## Global Architecture Discussion
 
 The architecture we propose comes after a reflexion about summarization and how we can handle modularity in our tool. The examples given above are not exhaustive, and summarization can be managed in our tool by many other ways. For example, one could argue that sentence compression is not a post but a pre-processing. In fact, that is true in many ways as sentence compression can be used prior to sentence extraction in order to create several versions of each sentence and come closer to an abstractive system and our tool allows it. Moreover, one could say that re-ordering is not a post-processing but should be integrated at the very core of a selection method (for example by including a coherence score). This also is allowed in our tool, as SelectionMethod returns an ordered list of sentences.
+
+## Method architecture and modularity
+
+We decompose a summarization method in four steps (or atomic processings) : IndexBuilder, CharacteristicBuilder, ScoringMethod, SelectionMethod. All steps are independent one to another and the communication between them is done by the Process class that controls their execution and compatibility.
+The atomic processings have their input and output specified via inheritance of ParameterizedMethod (see Figure) and the implementation of some interfaces in the list above :
+* IndexBasedIn/Out
+* SentenceCharacteristicBasedIn/Out
+* QueryBasedIn/Out
+* ListClusterbasedIn/Out
+* ScoreBasedIn/Out
+
+These interfaces make the Process class able to use java methods to adapt input and output between each atomic processing.
+
+
+All atomic processings are independent and follow compatibility rules, so our system architecture is completely modular. 
