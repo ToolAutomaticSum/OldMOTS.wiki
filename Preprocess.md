@@ -7,7 +7,7 @@ For this task, MOTS use the AbstractPreProcess class. All subclass will be compu
 	* <OPTION NAME="StopWordListFile"> <OPTIONAL> Load list of stopword. If not present, documents won't be filtered from stopwords.
 
 * StanfordNLPPreProcess : Can apply some StanfordNLPPreprocess such as tokenizing, sentence splitting, pos tagging, lemmatization, and more to come
-	* <OPTION NAME="PropStanfordNLP"> <OPTIONAL> Specify [StanfordNLP annotators] (https://stanfordnlp.github.io/CoreNLP/dependencies.html).
+	* <OPTION NAME="PropStanfordNLP"> <OPTIONAL> Specify [StanfordNLP annotators](https://stanfordnlp.github.io/CoreNLP/dependencies.html).
 	Language model path are specify in stanfordNLP.StanfordNLPProperties. Default : 'tokenize, ssplit, pos, lemma'
 
 * WordSplitter <OPTIONAL> Greedy tokeizer 
@@ -15,7 +15,7 @@ For this task, MOTS use the AbstractPreProcess class. All subclass will be compu
 <!--* StopWordsRemover <OPTIONAL> Remove stop words based on dictionnary-->
 
 * TextStemming <OPTIONAL> Stemming based on SnowballStemmer (16 languages supported)
-* Lemmatization <OPTIONAL> Lemmatization based on [Ahmet Aker work] (http://staffwww.dcs.shef.ac.uk/people/A.Aker/publications.html)
+* Lemmatization <OPTIONAL> Lemmatization based on [Ahmet Aker work](http://staffwww.dcs.shef.ac.uk/people/A.Aker/publications.html)
 
 ## Example
 

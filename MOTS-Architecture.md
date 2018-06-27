@@ -11,7 +11,7 @@ A method can have multiple IndexBuilder, CharacteristicBuilder and ScoringMethod
 
 So MOTS system consists in reading a "multicorpus" and apply a summarization model to compute summaries. A summarization model is composed of three steps, each of them decomposable and modular:
 
-* [Preprocess](): Apply preprocessing to each text from the multicorpus: Cutting raw text into sentences/words, lemmatization, stemming, stop words filtering, POS tagging;
+* [Preprocess](https://github.com/ToolAutomaticSum/MOTS/wiki/Preprocess): Apply preprocessing to each text from the multicorpus: Cutting raw text into sentences/words, lemmatization, stemming, stop words filtering, POS tagging;
 * [Process]() : At this step, one or more methods are applied to summarize every single corpus. A summarization method is decomposed as: 
     * [IndexBuilder]() (5 implemented): index generation for words/n-grams;
     * [CharacteristicBuilder]() (8 implemented): generation of sentence characteristics based on the index;
