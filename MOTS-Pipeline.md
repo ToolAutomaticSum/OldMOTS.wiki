@@ -18,3 +18,8 @@ So MOTS system consists in reading a "multicorpus" and apply a summarization mod
     * [ScoringMethod]() (4 implemented): sentence scoring based on the characteristics;
     * [SelectionMethod]() (5 implemented): sentence selection according to sentence scores and/or  characteristics;
 * [Post-processing]() (currently in development) : here can be implemented methods that are processed after sentence selection, for example sentence re-ordering, pronominal reference resolution, sentence compression...
+
+
+## Global Architecture Discussion
+
+The architecture we propose comes after a reflexion about summarization and how we can handle modularity in our tool. The examples given above are not exhaustive, and summarization can be managed in our tool by many other ways. For example, one could argue that sentence compression is not a post but a pre-processing. In fact, that is true in many ways as sentence compression can be used prior to sentence extraction in order to create several versions of each sentence and come closer to an abstractive system and our tool allows it. Moreover, one could say that re-ordering is not a post-processing but should be integrated at the very core of a selection method (for example by including a coherence score). This also is allowed in our tool, as SelectionMethod returns an ordered list of sentences.
