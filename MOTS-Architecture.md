@@ -28,11 +28,11 @@ The architecture we propose comes after a reflexion about summarization and how 
 
 We decompose a summarization method in four steps (or atomic processings) : [IndexBuilder](), [CharacteristicBuilder](), [ScoringMethod](), [SelectionMethod](). All steps are independent one to another and the communication between them is done by the Process class that controls their execution and compatibility.
 The atomic processings have their input and output specified via inheritance of ParameterizedMethod (see Figure) and the implementation of some interfaces in the list above :
-* IndexBasedIn/Out
-* SentenceCharacteristicBasedIn/Out
-* QueryBasedIn/Out
-* ListClusterbasedIn/Out
-* ScoreBasedIn/Out
+* _IndexBasedIn/Out_
+* _SentenceCharacteristicBasedIn/Out_
+* _QueryBasedIn/Out_
+* _ListClusterbasedIn/Out_
+* _ScoreBasedIn/Out_
 
 These interfaces make the Process class able to use java methods to adapt input and output between each atomic processing.
 
