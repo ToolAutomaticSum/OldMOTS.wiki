@@ -2,6 +2,7 @@
 
 For the purpose of implementing state-of-the-art methods and facilitating new methods implementation, we use the pipeline decomposed as in figure.
 
+![](https://github.com/ToolAutomaticSum/MOTS/blob/master/docs/wiki/pipeline_MOTS.PNG)
 
 Core of our system, a summarization method is decomposed in four steps. These four steps follow the classic way of computing extractive or semi-extractive summaries. First, a method must define what a token is and how it is identified in the system. This is the index building step. Then, the method must express how a sentence is represented. This is the sentence characteristics building step. Next, it can score the sentences (not every extractive summarization method requires sentences to be scored). This is the sentence scoring step. Finally, sentences have to be selected to appear in the summary. This is the selection method step. 
 
