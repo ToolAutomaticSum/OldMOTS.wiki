@@ -12,7 +12,7 @@ So MOTS system consists in reading a "multicorpus" and apply a summarization mod
 
 * Preprocess: Apply preprocessing to each text from the multicorpus: Cutting raw text into sentences/words, lemmatization, stemming, stop words filtering, POS tagging;
 * Process : At this step, one or more methods are applied to summarize every single corpus. A summarization method is decomposed as: 
-    * IndexBuilder (5 implemented): index generation for words/n-grams;%, tf.idf, LDA model, word embeddings model computation;
+    * IndexBuilder (5 implemented): index generation for words/n-grams;
     * CharacteristicBuilder (8 implemented): generation of sentence characteristics based on the index;
     * ScoringMethod (4 implemented): sentence scoring based on the characteristics;
     * SelectionMethod (5 implemented): sentence selection according to sentence scores and/or  characteristics;
